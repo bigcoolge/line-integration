@@ -22,7 +22,7 @@
 
 		<springboot.version>2.0.3.RELEASE</springboot.version>
 
-		<mariadb.version>2.3.0</mariadb.version>
+		<mariadb.version>2.7.14</mariadb.version>
 
 		<line.bot.version>2.6.0</line.bot.version>
 	</properties>
